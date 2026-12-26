@@ -1,0 +1,37 @@
+Longboard - assets used
+
+Poly Haven (polyhaven.com), CC0
+  Sky: Kloppenheim 06 (Pure Sky)
+  Ground, road and rock pictures: Asphalt 02, Leafy Grass, Forest Leaves 02, Rock Face 03, Forest Ground 04
+  Shirt cloth: Cotton Jersey
+  Cliffs: shape and pictures from Marble Cliff 03 and Marble Cliff 06
+  Models: Concrete Road Barrier, Fern 02, Grass Medium 01
+  Trees: built from the bark and twig pictures of Fir Tree 01
+
+ambientCG (ambientcg.com), CC0
+  Flying leaves: Leaf Set 007
+
+MakeHuman (makehumancommunity.org)
+  Rider body, skin, eyes, shirt and jeans: MakeHuman system assets, CC0
+  Friends in the jeeps and the pickup, and drivers (bodies, skins, hair, clothes, shoes): MakeHuman system assets, CC0, some shirts recoloured
+  Gloves: "toigo gloves short" by MRT, CC0
+  Shoes: "Tennis shoes" by punkduck, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), picture made smaller
+
+Sketchfab, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Cars, all by Daniel Zhabotinsky (sketchfab.com/DanielZhabotinsky), converted and some repainted: Kiri '10, Urban '10, Ace '11, Sigil '07, Saba V12 '95, Lightbody Lifted '85, Shvan '92, LCT 3000 '07, Sialia SW '68, Canyon '75 Taxi, Lasley '67, Fairheaven LT '80, Conquer '89 Pickup, Asti Stradale '89
+  Open jeep: "Jeep Wrangler (free)" by Dfuxxc (sketchfab.com/3d-models/4528c95e2c0c425585fc3a3f49f6bad9), converted and repainted green
+  Helmet: "Bicycle Hat" by Sirapop.Satemrn, resized to fit the rider
+
+Freesound (freesound.org), cheering, cut
+  "Small group men cheering; encouraging" (675103), "Small Group Cheering and Clapping" (480738) and "Women Clapping and Exclaiming" (479889) by craigsmith, CC0
+
+Shouted cheers
+  Computer voices made with Chatterbox (github.com/resemble-ai/chatterbox, MIT licence), modelled on the Piper voice "libritts high" (LibriTTS, openslr.org/60), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+Crash voice
+  Made from "Hurt Sound Effects" by EZduzziteh (opengameart.org/content/hurt-sound-effects), CC0
+
+Text font
+  "Rajdhani" (Indian Type Foundry), from Google Fonts, SIL Open Font License
+
+Made with raylib (zlib licence). The longboard, plane, banner, hot air balloons, start and finish gates, road signs, birds, road, land and mountains are made by code.

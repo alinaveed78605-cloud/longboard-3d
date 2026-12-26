@@ -1,0 +1,23 @@
+# private
+android/signing.keystore
+android/signing.pass
+
+# built files (downloads are on the Releases page)
+*.exe
+*.apk
+*.idsig
+release/
+
+# made by the build
+android/data/
+
+# made while playing or testing
+windows/best.txt
+windows/shot*.png
+windows/*.wav
+
+# own sound, not for sharing
+windows/data/ehh-ehh-ehhhh.mp3
+
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+signing.keystore
+signing.pass
+test.apk
+data/
